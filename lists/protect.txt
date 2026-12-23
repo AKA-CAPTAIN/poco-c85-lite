@@ -1,0 +1,29 @@
+# never remove these. they are the floor the phone stands on.
+# listed here so you know what the scripts deliberately leave alone.
+
+# ui
+com.mi.android.globallauncher
+com.android.systemui
+com.android.settings
+com.google.android.inputmethod.latin
+com.miui.miwallpaper
+
+# telephony
+com.android.phone
+com.android.server.telecom
+com.android.providers.telephony
+com.android.telephony
+
+# framework / providers / security
+android
+com.google.android.permissioncontroller
+com.google.android.packageinstaller
+com.google.android.webview
+com.google.android.networkstack
+com.android.providers.media
+com.android.providers.contacts
+com.android.providers.downloads
+com.android.keychain
+com.miui.securitycenter
+com.xiaomi.account
+com.android.dynsystem

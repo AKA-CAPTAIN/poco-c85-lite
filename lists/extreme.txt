@@ -1,0 +1,27 @@
+# extreme: strips the phone to a shell.
+# after this: no play services, no play store, no dialer, no contacts,
+# no gallery, no file manager, no sms app, no cloud sync.
+# many third-party apps stop working. only run this on a device you can wipe.
+# keep in mind: gboard, settings, launcher and systemui are NOT touched.
+
+# google core
+com.google.android.gms
+com.google.android.gsf
+com.android.vending
+com.google.android.dialer
+com.google.android.contacts
+com.google.android.as
+com.google.android.gms.location.history
+com.google.mainline.telemetry
+
+# xiaomi ui apps / cloud
+com.miui.gallery
+com.miui.mediaeditor
+com.miui.extraphoto
+com.mi.globalminusscreen
+com.android.mms
+com.mi.android.globalFileexplorer
+com.miui.micloudsync
+com.xiaomi.micloud.sdk
+com.miui.mediaviewer
+com.miui.miwallpaper.overlay.customize

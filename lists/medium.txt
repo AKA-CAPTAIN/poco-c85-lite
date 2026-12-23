@@ -1,0 +1,24 @@
+# medium: google user apps and optional services.
+# the phone still works normally (calls, sms, store, play services).
+# you lose: gmail, maps, youtube, photos, drive, meet, search/assistant, messages, tts.
+
+com.google.android.gm
+com.google.android.apps.tachyon
+com.google.android.apps.docs
+com.google.android.apps.maps
+com.google.android.youtube
+com.google.android.apps.photos
+com.google.android.apps.walletnfcrel
+com.google.android.apps.adm
+com.google.android.gms.supervision
+com.google.android.googlequicksearchbox
+com.google.android.apps.nbu.files
+com.google.android.tts
+com.google.android.setupwizard
+com.google.android.hotwordenrollment.okgoogle
+com.google.android.hotwordenrollment.xgoogle
+com.google.android.as.oss
+com.google.ambient.streaming
+com.google.android.apps.messaging
+com.google.android.health.connect.backuprestore
+com.google.android.syncadapters.calendar
